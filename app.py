@@ -1,8 +1,8 @@
+import utils.session
 import utils.net
 import utils.clients
 import utils.http_session
 import utils.transport
-import utils.session
 import streamlit as st
 import pandas as pd
 import io
